@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peta Kampung Wisata Kota Tangerang</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/peta.css">
+</head>
+<body>
+<div id="map"></div>
+<div id="loader"><div class="spin"></div><p>Memuat peta…</p></div>
+
+<header id="top" class="pn">
+  <button id="btnMenu" class="ib" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  <a href="index.html" class="brand" title="Kembali ke Landing Page"><span class="logo"><i class="fa-solid fa-compass"></i></span>
+    <b>Jelajah Kampung Wisata<small>Kota Tangerang</small></b></a>
+  <div id="search">
+    <div class="sr"><input id="q" type="search" placeholder="Cari kampung wisata atau kecamatan…" autocomplete="off">
+      <button id="btnFilter" class="ib" aria-label="Filter"><i class="fa-solid fa-sliders"></i></button>
+      <span class="go"><i class="fa-solid fa-magnifying-glass"></i></span></div>
+    <div id="sug"></div>
+    <div id="filt">
+      <label>Kategori<select id="fkat"></select></label>
+      <label>Kecamatan<select id="fkec"></select></label>
+      <label>Jenis data<select id="ftp"></select></label>
+      <button id="reset">Reset filter</button>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html"><i class="fa-solid fa-arrow-left"></i> StoryMap</a>
+    <a href="#" data-modal="tentang">Tentang</a><a href="#" data-modal="data">Data &amp; Sumber</a><a href="#" data-modal="bantuan">Bantuan</a>
+  </nav>
+</header>
+
+<aside id="sb">
+  <a href="index.html" title="Kembali ke Landing Page"><i class="fa-solid fa-house"></i><span>Beranda</span></a>
+  <button data-act="kampung"><i class="fa-solid fa-location-dot"></i><span>Kampung Wisata</span></button>
+  <button data-act="beng"><i class="fa-solid fa-bus"></i><span>Trayek Si Benteng</span></button>
+  <button data-act="kec"><i class="fa-regular fa-map"></i><span>Wilayah Administrasi</span></button>
+  <button data-act="stat"><i class="fa-solid fa-chart-column"></i><span>Analisis &amp; Statistik</span></button>
+  <button data-act="unduh"><i class="fa-solid fa-download"></i><span>Unduh Data</span></button>
+  <div class="tag"><i>Jelajah</i><b>Kota Tangerang</b><i>Lebih Dekat</i></div>
+</aside>
+
+<div id="stats">
+  <div class="st"><i class="fa-solid fa-location-dot" style="background:#F97316"></i><div><span>Jumlah Kampung Wisata</span><b id="s1">–</b><small>lokasi</small></div></div>
+  <div class="st"><i class="fa-solid fa-building-columns" style="background:#2563EB"></i><div><span>Kecamatan Terlayani</span><b id="s2">–</b><small id="s2u">kecamatan</small></div></div>
+  <div class="st"><i class="fa-solid fa-route" style="background:#16A34A"></i><div><span>Panjang Trayek Si Benteng</span><b id="s3">–</b><small>km</small></div></div>
+  <div class="st"><i class="fa-solid fa-vector-square" style="background:#0F766E"></i><div><span>Luas Wilayah</span><b id="s4">–</b><small>km²</small></div></div>
+</div>
+
+<div id="tools" class="pn">
+  <button id="tIn" title="Perbesar"><i class="fa-solid fa-plus"></i></button>
+  <button id="tOut" title="Perkecil"><i class="fa-solid fa-minus"></i></button>
+  <button id="tHome" title="Tampilan awal"><i class="fa-solid fa-house"></i></button>
+  <button id="tLoc" title="Lokasi saya"><i class="fa-solid fa-crosshairs"></i></button>
+  <button id="tFs" title="Layar penuh"><i class="fa-solid fa-expand"></i></button>
+</div>
+
+<section id="panel" class="pn"></section>
+
+<div id="rc">
+  <div id="layers" class="pn">
+    <h3>Layer Peta <button class="tg ib"><i class="fa-solid fa-chevron-up"></i></button></h3>
+    <div class="bd">
+      <label class="sw"><input type="checkbox" id="chkG" checked><b></b><i class="fa-solid fa-location-dot" style="color:#F97316"></i>Kampung Wisata</label>
+      <label class="sw"><input type="checkbox" id="chkB" checked><b></b><i class="fa-solid fa-route" style="color:#2563EB"></i>Trayek Si Benteng</label>
+      <label class="sw"><input type="checkbox" id="chkK" checked><b></b><i class="fa-regular fa-square" style="color:#2563EB"></i>Batas Kecamatan</label>
+      <h4>Basemap</h4>
+      <label class="rd"><input type="radio" name="bm" value="0" checked>OpenStreetMap</label>
+      <label class="rd"><input type="radio" name="bm" value="1">Google Satellite</label>
+    </div>
+  </div>
+  <div id="legend" class="pn">
+    <h3>Legenda <button class="tg ib"><i class="fa-solid fa-chevron-up"></i></button></h3>
+    <div class="bd" id="lgBody"></div>
+    <div class="sc"><div id="scale"></div>
+      <svg viewBox="0 0 24 34" width="22" height="30"><path d="M12 1l9 30-9-7-9 7z" fill="#0f172a"/><path d="M12 1v23l-9 7z" fill="#94a3b8"/></svg></div>
+    <p class="src">Sumber Data: Tangerang Satu Peta – Pemerintah Kota Tangerang<br>Basemap: <span id="attr"></span></p>
+  </div>
+</div>
+
+
+<div id="fabs"><button id="fL"><i class="fa-solid fa-layer-group"></i> Layer</button><button id="fG"><i class="fa-solid fa-list"></i> Legenda</button></div>
+<div id="modal"><div class="mb"><button class="x2 ib" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button><div id="mc"></div></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+<script src="data/kecamatan.js"></script>
+<script src="data/kampung.js"></script>
+<script src="data/sibenteng.js"></script>
+<script src="data/cerita.js"></script><script src="js/peta.js"></script>
+</body>
+</html>

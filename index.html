@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Jelajahi cerita, daya tarik, dan lokasi kampung wisata di Kota Tangerang melalui panduan wisata interaktif.">
+<title>Jelajah Kampung Wisata Kota Tangerang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+<div class="reading-progress" id="readingProgress"></div>
+<header class="site-nav" id="top">
+ <a class="brand" href="#beranda"><span class="brand-mark"><i class="fa-solid fa-compass"></i></span><span>Jelajah <b>Tangerang</b><small>Panduan Kampung Wisata</small></span></a>
+ <button class="menu-toggle" id="menuToggle" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+ <nav id="mainNav"><a class="active" href="#beranda">Beranda</a><a href="#cerita">Cerita</a><a href="#pilihan">Destinasi</a><a class="nav-cta" href="peta.html">Buka peta ↗</a><a href="#harapan">Harapan</a></nav>
+</header>
+<main>
+<section class="hero" id="beranda">
+ <div class="hero-copy">
+  <div class="eyebrow"><span class="eyebrow-dot"></span> CERITA DARI LINGKUNGAN KITA</div>
+  <h1>Jelajah Kampung<br><em>Wisata</em> Kota Tangerang</h1>
+  <p class="hero-lead">Temukan sudut-sudut kota yang menyimpan cerita. Dari kampung kreatif hingga ruang hijau edukatif, setiap tempat punya cara sendiri untuk menyambut pengunjung.</p>
+  <div class="hero-actions"><a class="button button-light" href="#cerita">Mulai perjalanan <i class="fa-solid fa-arrow-down"></i></a><a class="button hero-map" href="peta.html">Eksplor peta <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+  <div class="hero-note"><i class="fa-solid fa-location-dot"></i> Kota Tangerang, Banten <span>•</span> Jelajah berbasis lokasi</div>
+ </div>
+ <div class="hero-art hero-photo" aria-label="Dokumentasi kampung wisata Kota Tangerang">
+  <img src="assets/foto/hero-jelajah.jpeg" alt="Suasana kampung wisata di Kota Tangerang">
+  <span class="hero-photo-label"><i class="fa-solid fa-location-dot"></i> Cerita dari lingkungan kita</span>
+ </div>
+ <div class="hero-bottom"><span>GULIR UNTUK MENJELAJAH</span><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<section class="quick-facts">
+ <div class="fact-intro"><span class="kicker">SEKILAS TANGERANG</span><h2>Kota dengan banyak cerita lokal</h2></div>
+ <div class="fact"><strong id="statKampung">112</strong><span>lokasi kampung wisata<br>pada data peta</span></div>
+ <div class="fact"><strong id="statKecamatan">13</strong><span>kecamatan<br>tercakup dalam peta</span></div>
+ <div class="fact"><strong>3</strong><span>trayek Si Benteng<br>pada data transportasi</span></div>
+</section>
+
+<section class="story-intro section-pad" id="cerita">
+ <div class="section-heading"><div><span class="kicker">01 — CERITA KOTA</span><h2>Perjalanan dimulai<br>dari kampung</h2></div><p>Perjalanan mengenal kampung wisata Kota Tangerang berawal dari hal yang dekat dengan kehidupan sehari-hari: keinginan warga untuk membuat lingkungan tempat tinggal menjadi lebih baik. Dari lorong yang ditata, lahan yang dimanfaatkan bersama, hingga kegiatan kebun dan pengolahan sampah, tumbuh berbagai inisiatif yang memberi wajah baru bagi kampung. Ketika perubahan itu mulai dikenal dan dikunjungi, ruang tempat warga beraktivitas juga menjadi ruang belajar bagi orang lain.</p></div>
+ <div class="story-banner">
+  <div class="banner-art banner-photo"><img src="assets/foto/perjalanan-kampung.jpg" alt="Suasana kegiatan dan ruang bersama di kampung wisata"><span class="banner-sticker">LOCAL<br>STORIES</span></div>
+  <div class="banner-copy"><span class="kicker light">MENJELAJAH LEBIH DEKAT</span><h3>Kota yang bercerita<br>dari kampungnya</h3><p>Tak semua kampung wisata lahir dengan cara yang sama. Ada yang bermula dari lingkungan kurang tertata lalu dibenahi bersama, ada yang mengembangkan kebun dan tanaman sebagai sarana edukasi, dan ada pula yang mengangkat identitas lokal melalui mural serta kegiatan kreatif. Data kampung wisata Kota Tangerang merekam beragam inisiatif tersebut dalam 112 lokasi yang tersebar di 13 kecamatan. Angka itu bukan sekadar jumlah titik di peta, melainkan pintu masuk untuk memahami gagasan, proses, dan kerja bersama di balik setiap tempat.</p><a href="#pilihan" class="banner-link">Temukan cerita pilihan <i class="fa-solid fa-arrow-right"></i></a></div>
+ </div>
+</section>
+
+<section class="chapters section-pad">
+ <div class="chapter-heading"><span class="kicker">02 — PERJALANAN WARGA</span><h2>Keindahan tumbuh<br>dari kebersamaan</h2><p>Setiap kampung punya cerita tentang gagasan, kepedulian, dan usaha warga dalam merawat lingkungannya.</p></div>
+ <div class="journey-photo"><img src="assets/foto/keindahan-kebersamaan.jpg" alt="Suasana kampung wisata dan kebersamaan warga"><p>Ruang bersama menjadi bagian penting dari pengalaman menjelajahi kampung wisata.</p></div>
+ <div class="story-steps">
+  <article><span>01 / BERAWAL DARI LINGKUNGAN</span><h3>Perubahan dimulai dari tempat tinggal sendiri</h3><p>Di sejumlah kampung, gagasan wisata tumbuh setelah warga melihat potensi di sekelilingnya. Lorong, lahan kosong, halaman, dan ruang yang sebelumnya kurang dimanfaatkan dapat ditata menjadi tempat yang lebih bersih, hijau, dan nyaman. Proses ini menunjukkan bahwa daya tarik sebuah kampung sering kali berawal dari kepedulian terhadap lingkungan sehari-hari.</p></article>
+  <article><span>02 / DIKERJAKAN BERSAMA</span><h3>Warga menjadi penggerak utama cerita</h3><p>Kebun kelompok, bank sampah, mural, kegiatan UMKM, dan ruang edukasi memperlihatkan bentuk keterlibatan yang berbeda. Setiap inisiatif membutuhkan perawatan dan keberlanjutan, bukan hanya pembangunan awal. Karena itu, saat berkunjung, wisatawan diajak melihat proses dan menghargai warga yang menjaga aktivitas tersebut tetap berjalan.</p></article>
+  <article><span>03 / MENJADI PENGALAMAN WISATA</span><h3>Pengunjung datang untuk mengenal, bukan sekadar melihat</h3><p>Kampung wisata menawarkan pengalaman yang dekat dengan kehidupan masyarakat. Pengunjung dapat belajar tentang tanaman, mengenali pengelolaan lingkungan, menikmati karya visual, atau memahami produk lokal. Pengalaman terbaik hadir ketika kegiatan wisata memberi manfaat bagi warga sekaligus menambah wawasan pengunjung.</p></article>
+ </div>
+</section>
+
+<section class="discover section-pad" id="pilihan">
+ <div class="section-heading"><div><span class="kicker">03 — LIMA WAJAH KAMPUNG</span><h2>Inilah wajah kampung<br>wisata Kota Tangerang</h2></div><p>Dari lorong kreatif hingga kebun edukasi, lima tempat ini memperlihatkan ragam pengalaman yang tumbuh dari inisiatif warga.</p></div>
+ <div class="discover-grid featured-grid" id="discoverGrid">
+  <article class="destination-card" role="button" tabindex="0" data-place-id="108"><div class="destination-art"><img src="assets/foto/kampung-pink-1.jpeg" alt="Kampung Pink"><small>KREATIF & MURAL</small></div><div class="destination-body"><h3>Kampung Pink</h3><p><i class="fa-solid fa-location-dot"></i> Tanah Tinggi · Tangerang</p><div class="destination-meta"><span>Kampung kreatif</span><span class="destination-story-hint">Baca cerita →</span></div></div></article>
+  <article class="destination-card" role="button" tabindex="0" data-place-id="22"><div class="destination-art"><img src="assets/foto/kampung-markisa-1.jpeg" alt="Kampung Markisa"><small>LINGKUNGAN & KREATIVITAS</small></div><div class="destination-body"><h3>Kampung Markisa</h3><p><i class="fa-solid fa-location-dot"></i> Pasar Baru · Karawaci</p><div class="destination-meta"><span>Kampung tematik</span><span class="destination-story-hint">Baca cerita →</span></div></div></article>
+  <article class="destination-card" role="button" tabindex="0" data-place-id="29"><div class="destination-art"><img src="assets/foto/kampung-darling-1.jpg" alt="Kampung Darling"><small>SADAR LINGKUNGAN</small></div><div class="destination-body"><h3>Kampung Darling</h3><p><i class="fa-solid fa-location-dot"></i> Cibodas · Cibodas</p><div class="destination-meta"><span>Lingkungan hijau</span><span class="destination-story-hint">Baca cerita →</span></div></div></article>
+  <article class="destination-card" role="button" tabindex="0" data-place-id="12"><div class="destination-art"><img src="assets/foto/danau-kalpataru-1.jpeg" alt="Kampung Tematik Danau Kalpataru"><small>WISATA EDUKASI</small></div><div class="destination-body"><h3>Kampung Tematik Danau Kalpataru</h3><p><i class="fa-solid fa-location-dot"></i> Poris Plawad Indah · Cipondoh</p><div class="destination-meta"><span>Alam & edukasi</span><span class="destination-story-hint">Baca cerita →</span></div></div></article>
+  <article class="destination-card" role="button" tabindex="0" data-place-id="3"><div class="destination-art"><img src="assets/foto/anthurium-1.jpg" alt="KWT Anthurium"><small>HORTIKULTURA</small></div><div class="destination-body"><h3>Kampung Anthurium Wisata Edukasi</h3><p><i class="fa-solid fa-location-dot"></i> Nambo Jaya · Karawaci</p><div class="destination-meta"><span>Pertanian & edukasi</span><span class="destination-story-hint">Baca cerita →</span></div></div></article>
+ </div>
+</section>
+
+<section class="browse-section section-pad" id="jelajah">
+ <div class="section-heading"><div><span class="kicker">04 — JELAJAHI SELURUH DATA</span><h2>Mau menjelajah<br>kampung yang mana?</h2></div><p>Pilih tema untuk menemukan kampung berdasarkan aktivitas dan potensi yang tercatat. Geser daftar ke samping, lalu buka cerita singkat setiap lokasi.</p></div>
+ <div class="browse-filters" id="browseFilters"><button class="active" data-category="Semua">Semua tema</button><button data-category="Edukasi & Literasi">Edukasi & literasi</button><button data-category="Pertanian & Ketahanan Pangan">Pertanian & lingkungan</button><button data-category="UMKM & Kuliner">UMKM & kuliner</button><button data-category="Tematik Lainnya">Tematik lainnya</button></div>
+ <div class="browse-rail-wrap"><button class="rail-arrow" id="browsePrev" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button><div class="browse-rail" id="browseRail"></div><button class="rail-arrow" id="browseNext" aria-label="Berikutnya"><i class="fa-solid fa-chevron-right"></i></button></div>
+ <p class="browse-count" id="browseCount">Memuat daftar kampung…</p>
+</section>
+
+<section class="map-launch section-pad" id="jelajah-peta"><div class="launch-copy"><span class="kicker">05 — SAATNYA JELAJAH</span><h2>Sudah punya<br>kampung incaran?</h2><p>Temukan lokasi, bandingkan kategori, cek trayek Si Benteng, dan rencanakan perjalananmu lewat peta interaktif.</p><a class="button launch-button" href="peta.html">Buka peta interaktif <i class="fa-solid fa-arrow-right"></i></a></div><div class="launch-features"><div><i class="fa-solid fa-location-dot"></i><b>112 lokasi</b><span>Temukan kampung pilihanmu</span></div><div><i class="fa-solid fa-bus"></i><b>Transportasi</b><span>Kenali trayek Si Benteng</span></div><div><i class="fa-solid fa-layer-group"></i><b>Jelajahi peta</b><span>Cari lokasi, pilih tampilan peta, dan lihat informasi wisata</span></div></div></section>
+
+<section class="hope-section section-pad" id="harapan">
+ <div class="hope-image"><img src="assets/foto/harapan-perjalanan.webp" alt="Suasana perjalanan dan harapan kampung wisata Kota Tangerang"></div>
+ <div class="hope-copy"><span class="kicker">06 — HARAPAN PERJALANAN</span><h2>Semoga setiap kunjungan membawa arti</h2><p>Jelajah Kampung Wisata Kota Tangerang diharapkan menjadi jendela untuk mengenal kota dari sisi yang lebih dekat dan manusiawi. Melalui cerita dan peta ini, pengunjung dapat menemukan tempat baru, memahami potensi lokal, serta melihat bahwa perubahan lingkungan dapat tumbuh dari langkah sederhana yang dilakukan bersama.</p><p>Lebih dari sekadar mengenalkan destinasi, perjalanan ini diharapkan mendorong wisata yang menghargai kehidupan warga, mendukung kegiatan lokal, dan menjaga keberlanjutan lingkungan. Sebab kampung bukan hanya tempat untuk dikunjungi, tetapi ruang hidup yang menyimpan identitas, pengetahuan, dan harapan masyarakatnya.</p><a href="peta.html" class="banner-link">Lanjutkan perjalanan melalui peta <i class="fa-solid fa-arrow-right"></i></a></div>
+</section>
+<section class="visitor-note section-pad"><div class="note-icon"><i class="fa-solid fa-handshake-angle"></i></div><div><span class="kicker">BERWISATA DENGAN BIJAK</span><h2>Datang sebagai tamu,<br>hargai sebagai rumah</h2><p>Kampung wisata adalah lingkungan tempat warga tinggal dan beraktivitas. Jaga kebersihan, hormati privasi, minta izin sebelum memotret warga, dan dukung usaha lokal saat berkunjung.</p></div></section>
+
+<div class="story-modal" id="placeModal" aria-hidden="true">
+ <div class="story-modal-backdrop" data-close-modal></div>
+ <article class="story-modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <button class="modal-close" type="button" aria-label="Tutup cerita" data-close-modal><i class="fa-solid fa-xmark"></i></button>
+  <div class="modal-photo-wrap" id="modalPhotoGallery"><img id="modalPhoto" alt="" loading="lazy"><button class="gallery-arrow prev" id="photoPrev" aria-label="Foto sebelumnya">‹</button><button class="gallery-arrow next" id="photoNext" aria-label="Foto berikutnya">›</button><span id="modalPhotoNote">Dokumentasi lokasi · 1/2</span></div>
+  <div class="modal-content">
+   <span class="kicker" id="modalKicker">CERITA KAMPUNG</span>
+   <h2 id="modalTitle">Nama kampung</h2>
+   <p class="modal-location" id="modalLocation"></p>
+   <div class="modal-story" id="modalStory"></div>
+   <div class="modal-highlights"><h3>Yang bisa dikenali</h3><ul id="modalActivities"></ul></div>
+   <div class="modal-facts" id="modalFacts"></div>
+   <div class="modal-actions"><a class="button button-dark" id="modalMap" href="peta.html">Telusuri lokasi pada peta <i class="fa-solid fa-arrow-right"></i></a><a class="modal-source" id="modalStorySource" target="_blank" rel="noopener" hidden>Baca publikasi terkait <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a class="modal-source" id="modalPhotoSearch" target="_blank" rel="noopener">Cari dokumentasi foto <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+   <p class="modal-footnote">Cerita kampung disusun dari atribut data lokasi dan sumber publik yang tersedia. Untuk informasi terbaru mengenai kunjungan, kegiatan, dan biaya, silakan konfirmasi kepada pengelola. Hormati warga karena kawasan ini juga merupakan lingkungan tempat tinggal.</p>
+  </div>
+ </article>
+</div>
+</main>
+<footer><div class="footer-top"><a class="brand footer-brand" href="#beranda"><span class="brand-mark"><i class="fa-solid fa-compass"></i></span><span>Jelajah <b>Tangerang</b><small>Panduan Kampung Wisata</small></span></a><p>Temukan cerita lokal, kenali potensinya, dan jelajahi dengan lebih dekat.</p><a href="#top" class="back-top">Kembali ke atas ↑</a></div><div class="footer-bottom"><span>© 2026 Jelajah Kampung Wisata Kota Tangerang</span><span class="creator-credit">Dikembangkan oleh <strong>Qaulan Mutiara Syadida</strong></span><span>Data lokasi: Pemerintah Kota Tangerang · Basemap peta: OpenStreetMap</span></div></footer>
+<script src="data/kampung.js"></script><script src="data/ringkasan.js"></script><script src="data/cerita.js"></script><script src="js/story.js"></script>
+</body></html>

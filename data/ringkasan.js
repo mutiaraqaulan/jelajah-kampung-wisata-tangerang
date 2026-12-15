@@ -1,0 +1,1 @@
+var RINGKASAN={"kampung": 112, "trayek": 3, "km": 128.9, "kec": 13, "luas": 179.1};
